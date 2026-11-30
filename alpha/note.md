@@ -1,7 +1,7 @@
 ## 变更
 
-- 调整一些图标
+- 优化一些 UI 性能
 
 ## Changes
 
-- Adjust some icons
+- Optimized the UI performance
