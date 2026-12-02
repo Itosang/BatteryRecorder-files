@@ -1,7 +1,7 @@
 ## 变更
 
-- 优化一些 UI 性能
+- 优化设置页 UI
 
 ## Changes
 
-- Optimized the UI performance
+- Optimized the settings page UI
