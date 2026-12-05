@@ -1,9 +1,7 @@
 ## 变更
 
-- 更新记录格式
-- 加入库仑计单位校准
+- 分离并联双电芯和串联双电芯设置
 
 ## Changes
 
-- Updated the record format
-- Added the charge counter unit calibration
+- Separated parallel dual-cell and series dual-cell settings
