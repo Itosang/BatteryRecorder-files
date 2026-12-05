@@ -1,7 +1,7 @@
 ## 变更
 
-- 分离并联双电芯和串联双电芯设置
+- 修复 FileSummaryCache 与 GZIP 压缩冲突导致的崩溃
 
 ## Changes
 
-- Separated parallel dual-cell and series dual-cell settings
+- Fixed a crash caused by a conflict between FileSummaryCache and GZIP compression.
