@@ -1,7 +1,7 @@
 ## 变更
 
-- 没东西，只是测试一下 CI 发布
+- 优化记录详情页 UI
 
 ## Changes
 
-- Nothing, just test CI publish
+- Optimized the record detail page UI
