@@ -1,7 +1,9 @@
 ## 变更
 
-- 修复 FileSummaryCache 与 GZIP 压缩冲突导致的崩溃
+- 修复电压曲线异常
+- 修复续航预测 mAh 容量异常
 
 ## Changes
 
-- Fixed a crash caused by a conflict between FileSummaryCache and GZIP compression.
+- Fixed a voltage chart abnormal
+- Fixed predicted mAh capacity abnormal
