@@ -2,94 +2,88 @@
 
 ### 记录器（Server）
 
-- 适配“公平运行内存”机制
-- 适配 Android 10~17
-- 新增无障碍服务模式
-- 新增实时功耗悬浮窗
-- 新增充放电电量报警
-- 新增状态栏图标数据显示
-- 新增电池状态校准
-- 新增点击实时通知点击打开 App
-- 新增 Magisk 自启动模块
-- 新增“兼容设置”：轮询获取前台 App
-- 修复 HyperOS 打开通知崩溃、通知不显示等等问题
-- 移除“批量大小” / “写入延迟设置”
-- 优化 OneUI / AOSP 系统下通知图标
-- 独立通知分组，防止通知同 Metric 通知折叠
-- 不记录小窗 App
+- 新增澎湃超级岛支持
+- 新增 Android 16+ 实时活动支持
+- 新增状态栏更多数据显示
+- 新增状态栏图标显示使用系统默认字体（非主题字体）
+- 新增实时通知/悬浮窗自定义内容功能
+- 新增实时通知/悬浮窗查看续航预测
+- 新增悬浮窗大小设置
+- 新增支持在设备未解锁时进行记录
+- 修复某个极特殊系统实现中注册电量报警通知导致的崩溃
+- 修复部分系统字体初始化不完整导致状态栏显示通知崩溃
+- 修复息屏掉电百分比统计异常
+- 修复澎湃 OS 状态栏图标显示
+- 修复 OriginOS5 系统上通知崩溃
+- 修复 ImGUI 悬浮窗大小更新延迟的问题
+- 修复 ImGUI 悬浮窗内存泄露问题
+- 修复 ColorOS 12-16 上的内存泄露
+- 优化记录器自动重启逻辑，只在必要时重启
 
 ### 查看器（App）
 
-- 适配“公平运行内存”机制
-- 新增续航预测分数
-- 新增记录详情长截图设备信息
-- 新增 Alpha 版本更新检测
-- 新增更新检测时大陆加速
-- 新增 App 内置离线手册
-- 新增独立“兼容设置”页，包含：
-
-    - 轮询获取息屏状态 (HyperOS / MagicOS / OriginOS 默认开启)
-    - 轮询获取前台 App (HyperOS 默认开启)
-    - 通知兼容模式 (OriginOS 默认开启)
-
-- 新增独立“关于”页，支持手动检查更新，加入开源许可声明
-- 新增独立“主题”设置页，预测性返回手势开关、多种主题、HDR 实时曲线
-- 新增充电时也可查看续航预测
-- 新增历史列表标记最近查看的记录
-- 新增历史记录备注
-- 新增手动重启服务按钮
-- 修复温度曲线 0 度以下被截断的问题
-- 优化首页统计、续航预测与息屏功耗统计算法
+- 新增更有表现力的全新 UI 并混合部分 COUI
+- 新增满电电池容量预测
+- 新增库仑计记录和基于库仑计的续航预测
+- 新增单位自动校准
+- 新增界面缩放、语言切换、隐藏最近任务设置
+- 新增更多数据图表曲线
+- 新增设置 Provider
+- 解决国内 CDN 缓存导致收不到更新的问题
+- 修复服务启动导致 App 崩溃
+- 修复极其逆天的小众设备上的 Intent 跳转崩溃
+- 修复无障碍模式悬浮窗无法使用
+- 优化预测算法的噪声处理
+- 优化一些文本
 
 ### 通用
 
-- 一些架构重构
-- 优化一些异常捕获、崩溃处理
+- 校准分离串联双电芯与并联双电芯
+- 解耦合续航预测模块，优化模型数据缓存
+- 一些架构重构，部分性能优化
+- 去除 X86 支持
 
 ## Changes
 
 ### Recorder (Server)
 
-- Added support for the Fair Memory mechanism
-- Added support for Android 10–17
-- Added Accessibility Service mode
-- Added a real-time power overlay
-- Added battery level alerts for charging and discharging
-- Added data display in the status bar icon
-- Added battery status calibration
-- Tapping the real-time notification now opens the app
-- Added a Magisk auto-start module
-- Added a compatibility setting for polling the foreground app
-- Fixed crashes and missing notifications on HyperOS, among other issues
-- Removed the Batch Size and Write Delay settings
-- Improved notification icons on One UI and AOSP-based systems
-- Separated notification groups to prevent notifications from collapsing with Metric notifications
-- Apps running in floating windows are no longer recorded
+- Added HyperOS island support
+- Added support for Android 16+ Live Updates
+- Added more status bar data displays
+- Status bar icons now use the system default font instead of the theme font
+- Added customizable content for real-time notifications and overlays
+- Added battery life predictions to real-time notifications and overlays
+- Added overlay size settings
+- Added support for recording while the device is locked
+- Fixed a crash when registering battery alerts on a rare system implementation
+- Fixed notification crashes caused by incomplete system font initialization
+- Fixed incorrect screen-off battery drain percentage statistics
+- Fixed status bar icon display on HyperOS
+- Fixed notification crashes on OriginOS 5
+- Fixed delayed overlay size updates in ImGui overlays
+- Fixed a memory leak in ImGui overlays
+- Fixed a memory leak on ColorOS 12–16
+- Improved automatic recorder restart logic so it restarts only when necessary
 
 ### Viewer (App)
 
-- Added support for the Fair Memory mechanism
-- Added battery life prediction scores
-- Added device information to long screenshots of record details
-- Added update checks for Alpha releases
-- Added mainland China acceleration for update checks
-- Added a built-in offline user guide
-- Added a dedicated Compatibility Settings page with:
-
-    - Screen-off status polling (enabled by default on HyperOS, MagicOS, and OriginOS)
-    - Foreground app polling (enabled by default on HyperOS)
-    - Notification compatibility mode (enabled by default on OriginOS)
-
-- Added a dedicated About page with manual update checks and open-source license notices
-- Added a dedicated Theme Settings page with a predictive back gesture toggle, multiple themes, and HDR real-time charts
-- Added battery life predictions while charging
-- Added an indicator for the most recently viewed record in the history list
-- Added history record remarks
-- Added a button to restart the service manually
-- Fixed temperature curves being clipped below 0°C
-- Improved the algorithms for home statistics, battery life predictions, and screen-off power consumption statistics
+- Added a refreshed UI with more expressive visuals and selected COUI components
+- Added full-charge battery capacity prediction
+- Added coulomb counting and coulomb-based battery life prediction
+- Added automatic unit calibration
+- Added settings for UI scaling, language, and hiding the app from recent tasks
+- Added more chart data series
+- Added a Settings Provider
+- Fixed update checks failing because of stale domestic CDN caches
+- Fixed an app crash when starting the service
+- Fixed intent navigation crashes on a very small number of unusual devices
+- Fixed overlays not working in Accessibility mode
+- Improved noise handling in the prediction algorithm
+- Improved some text
 
 ### General
 
-- Refactored parts of the architecture
-- Improved exception handling and crash handling
+- Improved calibration to distinguish series- and parallel-connected dual-cell batteries
+- Decoupled the battery life prediction module and improved model data caching
+- Refactored parts of the architecture and made some performance improvements
+- Removed x86 support

@@ -1,6 +1,6 @@
 {
-  "versionName": "v2.2.2-prerelease2",
-  "versionCode": 1050,
-  "note": "https://raw.githubusercontent.com/Itosang/BatteryRecorder-files/main/prerelease/note.md",
-  "link": "https://raw.githubusercontent.com/Itosang/BatteryRecorder-files/main/prerelease/batteryrecorder-v2.2.2-prerelease2.apk"
+  "versionName": "v2.3.0-release",
+  "versionCode": 1150,
+  "note": "https://raw.githubusercontent.com/Itosang/BatteryRecorder-files/main/stable/note.md",
+  "link": "https://raw.githubusercontent.com/Itosang/BatteryRecorder-files/main/stable/batteryrecorder-v2.3.0-release.apk"
 }
