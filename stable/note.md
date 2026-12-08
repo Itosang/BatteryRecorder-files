@@ -42,6 +42,8 @@
 - 解耦合续航预测模块，优化模型数据缓存
 - 一些架构重构，部分性能优化
 - 去除 X86 支持
+- 修复大量内存泄漏可能
+- 减少大量日志噪声
 
 ## Changes
 
@@ -87,3 +89,5 @@
 - Decoupled the battery life prediction module and improved model data caching
 - Refactored parts of the architecture and made some performance improvements
 - Removed x86 support
+- Fixed a large number of memory leaks may
+- Reduced significant log noise
