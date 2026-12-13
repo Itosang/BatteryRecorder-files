@@ -1,7 +1,7 @@
 ## 变更
 
-- 优化记录详情页 UI
+- 大幅优化续航预测算法
 
 ## Changes
 
-- Optimized the record detail page UI
+- Significantly optimized the battery life prediction algorithm
