@@ -1,7 +1,7 @@
 ## 变更
 
-- 大幅优化续航预测算法
+- 修复满电状态下续航预测的一个问题
 
 ## Changes
 
-- Significantly optimized the battery life prediction algorithm
+- Fixed an issue with range prediction when the battery is fully charged
