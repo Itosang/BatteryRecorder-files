@@ -1,7 +1,7 @@
 ## 变更
 
-- 修复满电状态下续航预测的一个问题
+- 焕新图标设计
 
 ## Changes
 
-- Fixed an issue with range prediction when the battery is fully charged
+- Refresh icon design
