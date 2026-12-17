@@ -1,7 +1,7 @@
 ## 变更
 
-- 焕新图标设计
+- 调整一些 UI 设计
 
 ## Changes
 
-- Refresh icon design
+- Adjust some UI designs
