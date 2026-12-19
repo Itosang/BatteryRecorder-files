@@ -1,7 +1,7 @@
 ## 变更
 
-- 修复多栈崩溃
+- 由 native 实现的续航预测缓存计算
 
 ## Changes
 
-- Fixed a crash of multi-track
+- Refactored the prediction algorithm impl by native
