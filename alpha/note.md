@@ -1,9 +1,7 @@
 ## 变更
 
-- 调整一些 UI 设计
-- 新增两种页面切换动画，并优化现有的
+- 修复 ColorOS 17.0.2.300+ 的状态栏图标不更新问题
 
 ## Changes
 
-- Adjust some UI designs
-- Added two new page transition animations and optimized the existing ones
+- Fixed an issue of the status bar icon not updating abnormal on ColorOS 17.0.2.300+.
